@@ -4,9 +4,9 @@ Laura is a Windows personal assistant built with **.NET 10 / .NET MAUI**, native
 
 ## Showcase
 
-![Laura HUD with the system monitor, the reactor core and the conversation panel](Docs/media/showcase-hud.webp)
+![Laura HUD with the system monitor, the reactor core and the conversation panel](docs/media/showcase-hud.webp)
 
-![LAURA Brain graph view with a note, its relations and metadata](Docs/media/showcase-brain.webp)
+![LAURA Brain graph view with a note, its relations and metadata](docs/media/showcase-brain.webp)
 
 ## Overview
 
