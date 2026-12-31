@@ -2,6 +2,12 @@
 
 Laura is a Windows personal assistant built with **.NET 10 / .NET MAUI**, native WinUI controls and a dark red HUD. Concentric reactor rings rotate in opposite directions, pulse in the same red as idle while listening and glow bright red while speaking. CPU, RAM, GPU, dedicated VRAM, disk active time and Ethernet traffic have real progress meters. Network utilization is relative to the wired adapter's link capacity, not an Internet speed test.
 
+## Showcase
+
+![Laura HUD with the system monitor, the reactor core and the conversation panel](Docs/media/showcase-hud.webp)
+
+![LAURA Brain graph view with a note, its relations and metadata](Docs/media/showcase-brain.webp)
+
 ## Overview
 
 The HUD uses a shared four-point spacing scale, quiet dark surfaces and bundled Lucide SVG icons. The monitor orders CPU, RAM, GPU, dedicated VRAM, every physical disk by its Windows number, and Ethernet. GPU usage and system-wide dedicated memory refer to the same hardware adapter; shared RAM is not presented as VRAM. Disk bars measure active time, with physical capacity and mapped drive letters underneath. Ethernet measures a connected wired adapter separately from the general network statistics provided to assistant tools. Unavailable readings hide their bar. Native metadata discovery and sampling run off the UI thread. Conversation bubbles identify the author and timestamp, with compact voice actions above the composer and translated tooltips. At widths below 1220, the header's monitor button switches the left panel between the reactor and scrollable system dashboard, keeping chat and input accessible down to 720 × 600. Reactor geometry is retained; Windows' animation preference disables continuous motion. Chat scrolls by coordinates after layout so history replacement cannot reference a detached bubble, and reading earlier messages does not force scrolling to the newest response.
